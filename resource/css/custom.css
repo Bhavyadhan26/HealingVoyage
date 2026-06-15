@@ -1,0 +1,80 @@
+@font-face {
+        font-family: "Font Awesome 6 Free";
+        font-style: normal;
+        font-weight: 400;
+        font-display: block;
+        src: url(./assets/fonts/fa-regular-400.woff2) format("woff2"), url(./assets/fonts/fa-regular-400.ttf) format("truetype")
+    }
+
+    .fa-regular,
+    .far {
+        font-family: "Font Awesome 6 Free";
+        font-weight: 400
+    }
+
+    @font-face {
+        font-family: "Font Awesome 6 Free";
+        font-style: normal;
+        font-weight: 900;
+        font-display: block;
+        src: url(./assets/fonts/fa-solid-900.woff2) format("woff2"), url(./assets/fonts/fa-solid-900s.ttf) format("truetype")
+    }
+
+    .fa-solid,
+    .fas {
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900
+    }
+
+    @font-face {
+        font-family: "Font Awesome 6 Brands";
+        font-style: normal;
+        font-weight: 400;
+        font-display: block;
+        src: url(./assets/fonts/fa-brands-400.woff2) format("woff2"), url(./assets/fonts/fa-brands-400.ttf) format("truetype")
+    }
+
+    .fa-brands,
+    .fab {
+        font-family: "Font Awesome 6 Brands";
+        font-weight: 400
+    }
+
+.salus-frame-container {
+				width: 616px;
+				max-height: 650px;
+				right: 10px;
+				bottom: 5px;
+			}
+
+			.salus-frame-container {
+				height: 100%;
+				transition: all .4s,bottom .8s ease-in-out !important;
+				top:auto !important;
+			}
+
+			.iticks-pop-button{
+				z-index:9999 !important;
+			}
+
+			body.mobile .salus-frame-container {
+				width: 100% !important;
+				height: 100% !important;
+				max-height:unset !important;
+				right: 0 !important;
+				left: 0 !important;
+			}
+			.salus-container-hidden{
+				bottom: -100% !important;
+			}
+
+			#close_chat_btn{
+				position: absolute;
+				/*top: 10px;*/
+				right: 5px;
+				border: none;
+				/*padding: 5px 10px;*/
+				cursor: pointer;
+				/*border-radius: 50%;*/
+				background-color:white;
+			}
