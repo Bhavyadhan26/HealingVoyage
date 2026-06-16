@@ -321,7 +321,7 @@
       </div>
     </div>
   </header>
-  <div class="banner-new-design container-fluid">
+  <div class="banner-new-design container-fluid vh-100 d-flex flex-column justify-content-center">
     <div class="text-center">
       <!-- <div class="bg-light-green d-inline-block my-3 rounded-pill">
         <span class="fw-semibold px-3 py-3 small text-green-3"><img alt="" class="me-2"
@@ -340,7 +340,7 @@
           Treatment</span><i class="fa-arrow-right fa-solid small text-secondary"></i> Explore
         India
       </p>
-      <p class="text-secondary">
+      <p class="text-secondary px-3 px-md-5 mx-auto" style="max-width: 700px;">
         Get a free online consultation & medical visa prescription. Treat at
         top accredited Indian dental clinics at fixed, transparent costs, and
         explore beautiful destinations.
@@ -569,7 +569,7 @@
         </div>
       </div>
       <div>
-        <div class="carousel slide" id="carouselDestinaiton">
+        <div class="carousel slide" id="carouselDestinaiton" data-bs-ride="carousel">
           <div class="carousel-inner">
             <div class="active carousel-item">
               <div class="row">
@@ -764,11 +764,91 @@
               <div class="col">
                 <div class="form-group">
                   <div class="form-floating">
-                    <input class="bg-blue-7 border border-gray-2 form-control number-only"
-                      data-pristine-required-message="Country Code"
-                      data-url="https://healingvoyage.com/authenticate/get_ip_info" id="country_code" maxlength="5"
-                      minlength="1" name="country_code" placeholder="Country Code" required="" type="text" /><label
-                      for="country_code">
+                    <select class="bg-blue-7 border border-gray-2 form-select" id="country_code" name="country_code"
+                      required="">
+                      <option value="" disabled selected>Select</option>
+                      <option value="+93">Afghanistan (+93)</option>
+                      <option value="+355">Albania (+355)</option>
+                      <option value="+213">Algeria (+213)</option>
+                      <option value="+376">Andorra (+376)</option>
+                      <option value="+244">Angola (+244)</option>
+                      <option value="+54">Argentina (+54)</option>
+                      <option value="+374">Armenia (+374)</option>
+                      <option value="+61">Australia (+61)</option>
+                      <option value="+43">Austria (+43)</option>
+                      <option value="+973">Bahrain (+973)</option>
+                      <option value="+880">Bangladesh (+880)</option>
+                      <option value="+375">Belarus (+375)</option>
+                      <option value="+32">Belgium (+32)</option>
+                      <option value="+591">Bolivia (+591)</option>
+                      <option value="+55">Brazil (+55)</option>
+                      <option value="+56">Chile (+56)</option>
+                      <option value="+86">China (+86)</option>
+                      <option value="+57">Colombia (+57)</option>
+                      <option value="+506">Costa Rica (+506)</option>
+                      <option value="+385">Croatia (+385)</option>
+                      <option value="+53">Cuba (+53)</option>
+                      <option value="+420">Czech Republic (+420)</option>
+                      <option value="+45">Denmark (+45)</option>
+                      <option value="+593">Ecuador (+593)</option>
+                      <option value="+20">Egypt (+20)</option>
+                      <option value="+679">Fiji (+679)</option>
+                      <option value="+358">Finland (+358)</option>
+                      <option value="+33">France (+33)</option>
+                      <option value="+49">Germany (+49)</option>
+                      <option value="+30">Greece (+30)</option>
+                      <option value="+852">Hong Kong (+852)</option>
+                      <option value="+36">Hungary (+36)</option>
+                      <option value="+354">Iceland (+354)</option>
+                      <option value="+91">India (+91)</option>
+                      <option value="+62">Indonesia (+62)</option>
+                      <option value="+98">Iran (+98)</option>
+                      <option value="+964">Iraq (+964)</option>
+                      <option value="+353">Ireland (+353)</option>
+                      <option value="+972">Israel (+972)</option>
+                      <option value="+39">Italy (+39)</option>
+                      <option value="+81">Japan (+81)</option>
+                      <option value="+962">Jordan (+962)</option>
+                      <option value="+254">Kenya (+254)</option>
+                      <option value="+965">Kuwait (+965)</option>
+                      <option value="+961">Lebanon (+961)</option>
+                      <option value="+60">Malaysia (+60)</option>
+                      <option value="+52">Mexico (+52)</option>
+                      <option value="+212">Morocco (+212)</option>
+                      <option value="+977">Nepal (+977)</option>
+                      <option value="+31">Netherlands (+31)</option>
+                      <option value="+64">New Zealand (+64)</option>
+                      <option value="+234">Nigeria (+234)</option>
+                      <option value="+47">Norway (+47)</option>
+                      <option value="+968">Oman (+968)</option>
+                      <option value="+92">Pakistan (+92)</option>
+                      <option value="+51">Peru (+51)</option>
+                      <option value="+63">Philippines (+63)</option>
+                      <option value="+48">Poland (+48)</option>
+                      <option value="+351">Portugal (+351)</option>
+                      <option value="+974">Qatar (+974)</option>
+                      <option value="+40">Romania (+40)</option>
+                      <option value="+7">Russia (+7)</option>
+                      <option value="+966">Saudi Arabia (+966)</option>
+                      <option value="+65">Singapore (+65)</option>
+                      <option value="+27">South Africa (+27)</option>
+                      <option value="+82">South Korea (+82)</option>
+                      <option value="+34">Spain (+34)</option>
+                      <option value="+94">Sri Lanka (+94)</option>
+                      <option value="+46">Sweden (+46)</option>
+                      <option value="+41">Switzerland (+41)</option>
+                      <option value="+66">Thailand (+66)</option>
+                      <option value="+90">Turkey (+90)</option>
+                      <option value="+256">Uganda (+256)</option>
+                      <option value="+380">Ukraine (+380)</option>
+                      <option value="+971">United Arab Emirates (+971)</option>
+                      <option value="+44">United Kingdom (+44)</option>
+                      <option value="+1">United States / Canada (+1)</option>
+                      <option value="+598">Uruguay (+598)</option>
+                      <option value="+58">Venezuela (+58)</option>
+                      <option value="+84">Vietnam (+84)</option>
+                      <option value="+263">Zimbabwe (+263)</option>
+                    </select><label for="country_code">
                       ISD <span class="d-md-inline d-none">Code</span><sup class="text-danger">*</sup></label>
                   </div>
                 </div>
@@ -821,28 +901,29 @@
         <div class="col-12 col-md-12 col-xl-12">
           <ul class="flex-nowrap flex-row ms-1 nav nav-justified nav-pills overflow-auto">
             <li class="mb-2 me-3 nav-item">
-              <a class="active border border-1 border-green-3 me-1 nav-link px-4" data-bs-target="#pill-proc-implants"
-                data-bs-toggle="pill" role="tab" type="button">Dental Implants</a>
+              <a class="active border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center"
+                data-bs-target="#pill-proc-implants" data-bs-toggle="pill" role="tab" type="button">Dental Implants</a>
             </li>
             <li class="mb-2 me-3 nav-item">
-              <a class="border border-1 border-green-3 me-1 nav-link px-4" data-bs-target="#pill-proc-rct"
-                data-bs-toggle="pill" role="tab" type="button">Root Canal (RCT)</a>
+              <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center"
+                data-bs-target="#pill-proc-rct" data-bs-toggle="pill" role="tab" type="button">Root Canal (RCT)</a>
             </li>
             <li class="mb-2 me-3 nav-item">
-              <a class="border border-1 border-green-3 me-1 nav-link px-4" data-bs-target="#pill-proc-cosmetic"
-                data-bs-toggle="pill" role="tab" type="button">Cosmetic Dentistry</a>
+              <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center"
+                data-bs-target="#pill-proc-cosmetic" data-bs-toggle="pill" role="tab" type="button">Cosmetic
+                Dentistry</a>
             </li>
             <li class="mb-2 me-3 nav-item">
-              <a class="border border-1 border-green-3 me-1 nav-link px-4" data-bs-target="#pill-proc-crowns"
-                data-bs-toggle="pill" role="tab" type="button">Crowns & Bridges</a>
+              <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center"
+                data-bs-target="#pill-proc-crowns" data-bs-toggle="pill" role="tab" type="button">Crowns & Bridges</a>
             </li>
             <li class="mb-2 me-3 nav-item">
-              <a class="border border-1 border-green-3 me-1 nav-link px-4" data-bs-target="#pill-proc-ortho"
-                data-bs-toggle="pill" role="tab" type="button">Orthodontics</a>
+              <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center"
+                data-bs-target="#pill-proc-ortho" data-bs-toggle="pill" role="tab" type="button">Orthodontics</a>
             </li>
             <li class="mb-2 me-3 nav-item">
-              <a class="border border-1 border-green-3 me-1 nav-link px-4" data-bs-target="#pill-proc-fmr"
-                data-bs-toggle="pill" role="tab" type="button">Full Mouth Rehab</a>
+              <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center"
+                data-bs-target="#pill-proc-fmr" data-bs-toggle="pill" role="tab" type="button">Full Mouth Rehab</a>
             </li>
           </ul>
         </div>
@@ -856,15 +937,16 @@
                 <div class="col-9 col-lg-12 col-md-12 mb-2">
                   <div class="px-3 row">
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-tooth text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Single Implant (Indian brand)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 250</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            20,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -874,15 +956,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-tooth text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Single Implant (Imported)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 420</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            35,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -892,16 +975,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-circle-nodes text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           All-on-4 Implants (per arch)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount">
-                            3300</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            2,75,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -911,16 +994,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-circle-nodes text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           All-on-6 Implants (per arch)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount">
-                            4800</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            3,75,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -939,15 +1022,16 @@
                 <div class="col-9 col-lg-12 col-md-12 mb-2">
                   <div class="px-3 row">
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-house-medical text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Anterior RCT (Front Tooth)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 48</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            4,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -957,15 +1041,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-kit-medical text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Posterior RCT (Molar)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 78</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            6,500</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -975,15 +1060,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-bolt text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Single-Sitting RCT
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 90</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            7,500</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -993,15 +1079,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-microscope text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Microscope-assisted RCT
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 120</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            10,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1020,15 +1107,16 @@
                 <div class="col-9 col-lg-12 col-md-12 mb-2">
                   <div class="px-3 row">
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-sparkles text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Composite Veneer (per tooth)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 60</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            5,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1038,15 +1126,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-wand-magic-sparkles text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Porcelain Veneer (per tooth)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 120</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            10,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1056,15 +1145,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-face-smile text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           In-Office Laser Whitening
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 66</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            5,500</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1074,15 +1164,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-gem text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Smile Makeover Package
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 420</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            35,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1101,15 +1192,16 @@
                 <div class="col-9 col-lg-12 col-md-12 mb-2">
                   <div class="px-3 row">
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-crown text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           PFM Crown (Metal-Porcelain)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 60</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            5,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1119,15 +1211,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-chess-queen text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Zirconia Crown (CAD/CAM)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 145</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            12,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1137,15 +1230,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-link text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           PFM Bridge (per unit)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 60</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            5,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1155,15 +1249,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-cubes text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Zirconia Bridge (per unit)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 145</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            12,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1182,15 +1277,16 @@
                 <div class="col-9 col-lg-12 col-md-12 mb-2">
                   <div class="px-3 row">
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-grip-lines-vertical text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Metal Braces (Full Course)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 420</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            35,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1200,13 +1296,14 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-border-all text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">Ceramic Braces</p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 600</span>
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">Ceramic Braces</p>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            50,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1216,16 +1313,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-align-justify text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Invisalign / Clear Aligners
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount">
-                            1450</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            1,20,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1235,15 +1332,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-shield-halved text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Retainers (removable)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 42</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            3,500</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1262,16 +1360,16 @@
                 <div class="col-9 col-lg-12 col-md-12 mb-2">
                   <div class="px-3 row">
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-tooth text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Crown-based FMR (per arch)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount">
-                            1500</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            1,25,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1281,14 +1379,14 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-circle-check text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">Implant-based FMR</p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount">
-                            3300</span>
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">Implant-based FMR</p>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            2,75,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1298,15 +1396,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-cube text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Bone Grafting (socket)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 145</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            12,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1316,15 +1415,16 @@
                       </div>
                     </div>
                     <div class="col-lg-3 my-2">
-                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center">
+                      <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
                         <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center">
                           <i class="fa-solid fa-up-long text-green-3 fs-3"></i>
                         </div>
-                        <p class="fw-semibold mb-0 mt-2">
+                        <p class="card-title text-black fw-bold fs-6 mb-auto mt-2">
                           Sinus Lift (posterior)
                         </p>
-                        <p class="small text-secondary">
-                          Starting <span class="currency-code small">USD</span><span class="currency-amount"> 240</span>
+                        <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                          Starting <span class="currency-code small">INR</span><span class="currency-amount">
+                            20,000</span>
                         </p>
                         <div class="d-flex justify-content-center">
                           <a class="mx-2 text-decoration-none text-green-3" href="#dental-pricing-table">Cost</a><a
@@ -1341,641 +1441,166 @@
         </div>
       </div>
     </section>
-    <section class="container my-5" id="dental-pricing-table">
-      <div class="bg-white p-4 rounded-5 shadow-sm border border-light-green">
-        <h2 class="fw-bold text-center mb-2">
-          Dental Tourism India — Services & Price Reference (2025–26)
-        </h2>
-        <p class="text-secondary text-center mb-4">
-          Premium private clinic rates in Indian Rupees (INR). Mumbai rates
-          average 10–20% higher than Delhi for comparable premium chains.
-          Implant prices include fixture + abutment + crown.
-        </p>
-        <div class="table-responsive">
-          <table class="table table-bordered table-striped align-middle text-center" style="font-size: 0.95rem">
-            <thead class="table-dark" style="
-                  background-color: var(--blue-0);
-                  border-color: var(--blue-0);
-                ">
-              <tr>
-                <th style="width: 30%">Service Category</th>
-                <th style="width: 30%">Service & Notes</th>
-                <th style="width: 20%; color: #5cd3a2">Mumbai (INR)</th>
-                <th style="width: 20%; color: #8bcbf5">Delhi (INR)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <!-- Preventive -->
-              <tr>
-                <td class="fw-bold table-light" rowspan="4">
-                  PREVENTIVE & DIAGNOSTICS
-                </td>
-                <td>Initial consultation (Includes oral exam)</td>
-                <td class="fw-semibold">₹500 – ₹1,500</td>
-                <td class="fw-semibold">₹400 – ₹1,200</td>
-              </tr>
-              <tr>
-                <td>OPG / panoramic X-ray (Full mouth)</td>
-                <td class="fw-semibold">₹800 – ₹1,500</td>
-                <td class="fw-semibold">₹600 – ₹1,200</td>
-              </tr>
-              <tr>
-                <td>CBCT scan (Implant planning)</td>
-                <td class="fw-semibold">₹3,000 – ₹6,000</td>
-                <td class="fw-semibold">₹2,500 – ₹5,000</td>
-              </tr>
-              <tr>
-                <td>Scaling & polishing (Ultrasonic cleaning)</td>
-                <td class="fw-semibold">₹1,500 – ₹3,000</td>
-                <td class="fw-semibold">₹1,200 – ₹2,500</td>
-              </tr>
-              <!-- RCT -->
-              <tr>
-                <td class="fw-bold table-light" rowspan="3">
-                  ROOT CANAL TREATMENT (RCT)
-                </td>
-                <td>Anterior RCT (Front tooth, 1 canal)</td>
-                <td class="fw-semibold">₹5,000 – ₹9,000</td>
-                <td class="fw-semibold">₹4,000 – ₹7,500</td>
-              </tr>
-              <tr>
-                <td>Posterior / molar RCT (3–4 canals)</td>
-                <td class="fw-semibold">₹8,000 – ₹14,000</td>
-                <td class="fw-semibold">₹6,500 – ₹12,000</td>
-              </tr>
-              <tr>
-                <td>Single-sitting RCT (Rotary/laser-assisted)</td>
-                <td class="fw-semibold">₹9,000 – ₹15,000</td>
-                <td class="fw-semibold">₹7,500 – ₹13,000</td>
-              </tr>
-              <!-- Crowns & Caps -->
-              <tr>
-                <td class="fw-bold table-light" rowspan="3">
-                  CROWNS, CAPS & BRIDGES
-                </td>
-                <td>PFM crown (Porcelain fused to metal)</td>
-                <td class="fw-semibold">₹6,000 – ₹10,000</td>
-                <td class="fw-semibold">₹5,000 – ₹8,500</td>
-              </tr>
-              <tr>
-                <td>All-ceramic / E-max crown (High aesthetics)</td>
-                <td class="fw-semibold">₹10,000 – ₹18,000</td>
-                <td class="fw-semibold">₹8,500 – ₹15,000</td>
-              </tr>
-              <tr>
-                <td>Zirconia crown / bridge (CAD/CAM milled, per unit)</td>
-                <td class="fw-semibold">₹15,000 – ₹40,000</td>
-                <td class="fw-semibold">₹12,000 – ₹35,000</td>
-              </tr>
-              <!-- Implants -->
-              <tr>
-                <td class="fw-bold table-light" rowspan="4">
-                  DENTAL IMPLANTS
-                </td>
-                <td>Single implant (Indian brand, complete)</td>
-                <td class="fw-semibold">₹25,000 – ₹35,000</td>
-                <td class="fw-semibold">₹20,000 – ₹30,000</td>
-              </tr>
-              <tr>
-                <td>Single implant (Imported - Straumann/Nobel)</td>
-                <td class="fw-semibold">₹40,000 – ₹70,000</td>
-                <td class="fw-semibold">₹35,000 – ₹60,000</td>
-              </tr>
-              <tr>
-                <td>All-on-4 (per arch, 4 implants + fixed bridge)</td>
-                <td class="fw-semibold">₹3,00,000 – ₹6,00,000</td>
-                <td class="fw-semibold">₹2,75,000 – ₹5,50,000</td>
-              </tr>
-              <tr>
-                <td>All-on-6 (per arch, 6 implants + fixed bridge)</td>
-                <td class="fw-semibold">₹4,00,000 – ₹7,00,000</td>
-                <td class="fw-semibold">₹3,75,000 – ₹6,50,000</td>
-              </tr>
-              <!-- Cosmetic -->
-              <tr>
-                <td class="fw-bold table-light" rowspan="4">
-                  COSMETIC DENTISTRY
-                </td>
-                <td>Composite veneer (Direct bonding, per tooth)</td>
-                <td class="fw-semibold">₹6,000 – ₹12,000</td>
-                <td class="fw-semibold">₹5,000 – ₹10,000</td>
-              </tr>
-              <tr>
-                <td>Porcelain / ceramic veneer (Lab-fabricated)</td>
-                <td class="fw-semibold">₹12,000 – ₹25,000</td>
-                <td class="fw-semibold">₹10,000 – ₹22,000</td>
-              </tr>
-              <tr>
-                <td>In-office laser whitening (Single session)</td>
-                <td class="fw-semibold">₹6,500 – ₹15,000</td>
-                <td class="fw-semibold">₹5,500 – ₹12,000</td>
-              </tr>
-              <tr>
-                <td>Smile makeover package (Whitening+Veneers+Bonding)</td>
-                <td class="fw-semibold">₹40,000 – ₹2,50,000</td>
-                <td class="fw-semibold">₹35,000 – ₹2,00,000</td>
-              </tr>
-              <!-- Ortho -->
-              <tr>
-                <td class="fw-bold table-light" rowspan="3">ORTHODONTICS</td>
-                <td>Metal braces (Full course treatment)</td>
-                <td class="fw-semibold">₹40,000 – ₹70,000</td>
-                <td class="fw-semibold">₹35,000 – ₹60,000</td>
-              </tr>
-              <tr>
-                <td>Ceramic braces (Tooth-coloured)</td>
-                <td class="fw-semibold">₹55,000 – ₹90,000</td>
-                <td class="fw-semibold">₹50,000 – ₹80,000</td>
-              </tr>
-              <tr>
-                <td>Invisalign / clear aligners (Full course)</td>
-                <td class="fw-semibold">₹1,25,000 – ₹3,50,000</td>
-                <td class="fw-semibold">₹1,20,000 – ₹3,50,000</td>
-              </tr>
-              <!-- Full Mouth -->
-              <tr>
-                <td class="fw-bold table-light" rowspan="2">
-                  FULL MOUTH REHABILITATION
-                </td>
-                <td>Crown-based FMR (per arch, crowns only)</td>
-                <td class="fw-semibold">₹1,50,000 – ₹3,50,000</td>
-                <td class="fw-semibold">₹1,25,000 – ₹3,00,000</td>
-              </tr>
-              <tr>
-                <td>Implant-based FMR (Combined implants + crowns)</td>
-                <td class="fw-semibold">₹3,00,000 – ₹15,00,000</td>
-                <td class="fw-semibold">₹2,75,000 – ₹12,00,000</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
   </section>
-  <section class="container py-3" id="featured-packages">
-    <div class="text-center text-lg-start">
-      <p class="bg-icon d-inline-block fw-semibold px-3 py-1 rounded-pill shadow-sm small text-green-3">
-        All-Inclusive Bundles
+  <section class="container-fluid destination-bg">
+    <section class="container my-4 pb-3" id="featured-packages">
+      <div class="text-center">
+        <p class="bg-icon d-inline-block fw-semibold px-3 py-1 rounded-pill shadow-sm small text-green-3">
+          All-Inclusive Bundles
+        </p>
+      </div>
+      <h2 class="fw-bold h1 mb-3 text-center">
+        Treatment Packages
+      </h2>
+      <p class="text-secondary text-center mb-4">
+        All-inclusive dental care bundles with hotel stay, free online
+        consult, and sightseeing tours.
       </p>
-    </div>
-    <div class="justify-content-between row">
-      <div class="col-12 col-lg-9 col-md-9 text-center text-lg-start text-md-start">
-        <h2 class="fw-bold mb-0">Treatment Packages</h2>
-        <p class="text-secondary">
-          All-inclusive dental care bundles with hotel stay, free online
-          consult, and sightseeing tours.
-        </p>
-      </div>
-      <div class="col-12 col-lg-3 col-md-3">
-        <select aria-label=".form-select-lg example" class="border-blue-1 form-select form-select-lg mb-3"
-          id="package-country-selector">
-          <option selected="" value="all">All Cities</option>
-          <option value="mumbai">Mumbai</option>
-          <option value="delhi">Delhi NCR</option>
-          <option value="goa">Goa</option>
-          <option value="bengaluru">Bengaluru</option>
-        </select>
-      </div>
-    </div>
-    <div class="mt-3 row" id="package-slider-container">
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Premium Single Dental Implant">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/mumbai.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.8</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Premium Single Dental Implant
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Mumbai,
-              India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 420</span>
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Full Arch All-on-4 Implant System">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/delhi.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.7</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Full Arch All-on-4 Implant System
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Delhi
-              NCR, India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 3300</span>
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Full Arch All-on-6 Implant System">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/mumbai.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.9</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Full Arch All-on-6 Implant System
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Mumbai,
-              India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 4800</span>
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Complete Smile Makeover (10 Veneers)">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/goa.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.9</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Complete Smile Makeover (10 Veneers)
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Goa,
-              India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 1800</span>
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Full Mouth Rehabilitation (Bridges)">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/hyderabad.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.9</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Full Mouth Rehab (Bridges)
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Hyderabad,
-              India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 7200</span>
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Single-Sitting RCT + Zirconia Crown">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/bengaluru.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.8</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Single-Sitting RCT + Zirconia Crown
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Bengaluru,
-              India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 250</span>
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Invisalign Clear Aligners (Full Course)">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/chennai.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.6</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Invisalign Clear Aligners (Full Course)
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Chennai,
-              India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 1450</span>
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-4 col-lg-3 mt-3">
-        <div class="card h-100 package-cards">
-          <div class="destination-card">
-            <a class="destination-name text-decoration-none" data-bs-toggle="tooltip" href="#"
-              title="Hollywood Smile Package (Veneers+Laser)">
-              <img class="img-fluid" loading="lazy" src="./uploads/destination/images/goa.png"
-                style="height: 150px; object-fit: cover; width: 100%" />
-              <div class="card-overlay">
-                <span class="save-badge-hospital"><i class="fa-solid fa-star text-yellow-2"></i> 4.9</span>
-              </div>
-            </a>
-          </div>
-          <div class="card-body">
-            <a class="destination-name text-decoration-none" href="#">
-              <h5 class="card-title text-black fw-bold fs-6">
-                Hollywood Smile (Veneers + Laser)
-              </h5>
-            </a>
-            <span class="small text-secondary"><i class="fa-location-dot fa-solid me-1 text-green-3"></i>Goa,
-              India</span>
-            <p class="mb-0 mt-2 text-green-3 fw-bold small">
-              Starting <span class="currency-code small">USD</span><span class="currency-amount"> 2200</span>
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="container-fluid destination-bg mt-3 pt-3">
-    <section class="container mb-5">
-      <div class="justify-content-between row">
-        <div class="col-12 col-lg-9 col-md-9 text-center text-lg-start text-md-start">
-          <h2 class="fw-bold">
-            Top Specialists for Free Online Consultation
-          </h2>
-        </div>
-        <div class="col-12 col-lg-3 col-md-3 mb-3">
-          <select aria-label=".form-select-lg example" class="border-green-1 form-select form-select-lg mb-3"
-            data-url="https://healingvoyage.com/welcome/getDoctorsByCountry" id="telemed-doctor-country">
+      <div class="row justify-content-center mb-4">
+        <div class="col-12 col-md-4">
+          <select aria-label=".form-select-lg example" class="border-blue-1 form-select form-select-lg mb-3 mx-auto"
+            id="package-country-selector">
             <option selected="" value="all">All Cities</option>
             <option value="mumbai">Mumbai</option>
             <option value="delhi">Delhi NCR</option>
-            <option value="bengaluru">Bengaluru</option>
-            <option value="hyderabad">Hyderabad</option>
-            <option value="chennai">Chennai</option>
-            <option value="goa">Goa</option>
-            <option value="kerala">Kerala</option>
           </select>
         </div>
       </div>
-      <div class="col-12" id="telemed-doctor-list">
-        <div class="pb-2 row" data-is-slider="0" id="top_telmed_slider">
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Bikram K Mohanty" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/caa67675a20193baf9881261cddae687.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Sameer
-                  Patil</a>
-                <p class="mb-0 text-secondary">
-                  Prosthodontist &amp; Implantologist
-                </p>
-                <p class="small text-secondary">Mumbai, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
+      <div class="mt-3" id="package-slider-container">
+        <div class="mb-3 row">
+          <div class="col-12 col-md-12 col-xl-12">
+            <ul class="flex-nowrap flex-row ms-1 nav nav-justified nav-pills overflow-auto" id="package-pills-tab">
+              <li class="mb-2 me-3 nav-item">
+                <a class="active border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center rounded-pill"
+                  data-filter="PREVENTIVE & DIAGNOSTICS" style="cursor:pointer;">PREVENTIVE & DIAGNOSTICS</a>
+              </li>
+              <li class="mb-2 me-3 nav-item">
+                <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center rounded-pill"
+                  data-filter="ROOT CANAL TREATMENT (RCT)" style="cursor:pointer;">ROOT CANAL TREATMENT (RCT)</a>
+              </li>
+              <li class="mb-2 me-3 nav-item">
+                <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center rounded-pill"
+                  data-filter="CROWNS, CAPS & BRIDGES" style="cursor:pointer;">CROWNS, CAPS & BRIDGES</a>
+              </li>
+              <li class="mb-2 me-3 nav-item">
+                <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center rounded-pill"
+                  data-filter="DENTAL IMPLANTS" style="cursor:pointer;">DENTAL IMPLANTS</a>
+              </li>
+              <li class="mb-2 me-3 nav-item">
+                <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center rounded-pill"
+                  data-filter="COSMETIC DENTISTRY" style="cursor:pointer;">COSMETIC DENTISTRY</a>
+              </li>
+              <li class="mb-2 me-3 nav-item">
+                <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center rounded-pill"
+                  data-filter="ORTHODONTICS" style="cursor:pointer;">ORTHODONTICS</a>
+              </li>
+              <li class="mb-2 me-3 nav-item">
+                <a class="border border-1 border-green-3 me-1 nav-link px-4 h-100 d-flex align-items-center justify-content-center text-center rounded-pill"
+                  data-filter="FULL MOUTH REHABILITATION" style="cursor:pointer;">FULL MOUTH REHABILITATION</a>
+              </li>
+            </ul>
           </div>
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Manoj Sharma" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/0a4c95485b9eae4b3c33f5d620d6c0b0.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Anjali Rao</a>
-                <p class="mb-0 text-secondary">
-                  Cosmetic Dentist &amp; Smile Designer
-                </p>
-                <p class="small text-secondary">Delhi NCR, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12 text-end d-lg-block d-md-block d-none">
+            <button class="btn btn-green-3 mx-2" data-bs-slide="prev" data-bs-target="#treatmentPackagesCarousel"
+              type="button">
+              <i class="fa-angle-left fa-solid"></i></button><button class="btn btn-green-3 mx-2" data-bs-slide="next"
+              data-bs-target="#treatmentPackagesCarousel" type="button">
+              <i class="fa-angle-right fa-solid"></i>
+            </button>
           </div>
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Richie Gupta" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/843061329e124595da5c8ab23484a113.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Vikram Shah</a>
-                <p class="mb-0 text-secondary">
-                  Oral &amp; Maxillofacial Surgeon
-                </p>
-                <p class="small text-secondary">Bengaluru, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
+        </div>
+        <div class="carousel slide" id="treatmentPackagesCarousel" data-bs-ride="carousel">
+          <div class="carousel-inner" id="tp-carousel-inner">
           </div>
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Deepak Kalra" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/25beec2b55794ead3d8759147e40cf2c.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Priya
-                  Sharma</a>
-                <p class="mb-0 text-secondary">
-                  Periodontist (Gum Specialist)
-                </p>
-                <p class="small text-secondary">Chennai, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Nida Javed" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/1744366394_1c6f31eec4b3092290c5.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Rohit
-                  Khanna</a>
-                <p class="mb-0 text-secondary">
-                  Endodontist (RCT Specialist)
-                </p>
-                <p class="small text-secondary">Delhi NCR, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Mohd Fazil" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/1685698423_33ce88b44c5aa32d5e05.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Neha Kapoor</a>
-                <p class="mb-0 text-secondary">
-                  Orthodontist (Invisalign Expert)
-                </p>
-                <p class="small text-secondary">Mumbai, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Gurinder Bedi" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/1742801276_9e980cd299d0b155d1f1.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Sandeep
-                  Goel</a>
-                <p class="mb-0 text-secondary">Implant Specialist</p>
-                <p class="small text-secondary">Goa, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-lg-3 col-md-4 mb-lg-3 me-3 me-lg-0">
-            <div class="border-0 card h-100 rounded-4 shadow">
-              <div class="justify-content-center mt-3 row">
-                <div class="col-4">
-                  <img alt="Dr. Swati Chauhan" class="img-fluid rounded-circle" loading="lazy"
-                    src="./uploads/doctor/images/b6e3f515dbdd852df8147f4b39ae8b7a.jpg" />
-                </div>
-              </div>
-              <div class="card-body text-center">
-                <a class="card-title fs-5 fw-semibold mb-0 text-black text-decoration-none" href="#">Dr. Meera Nair</a>
-                <p class="mb-0 text-secondary">
-                  Full Mouth Rehabilitation Expert
-                </p>
-                <p class="small text-secondary">Kerala, India</p>
-                <p class="fw-semibold text-green-3">
-                  1st Appointment: <b>FREE</b> (Online)<br /><span class="small text-secondary">Visa Invitation Letter
-                    Included</span>
-                </p>
-              </div>
-              <div class="bg-white border-top-0 card-footer mb-2 rounded-4 text-center">
-                <a class="btn btn-green-3 p-3" href="#"><i class="blink-me fa-solid fa-video me-1"></i> Book Free
-                  Consult</a>
-              </div>
-            </div>
+        </div>
+        <div class="justify-content-center mt-3 row">
+          <div class="col-12 d-block d-lg-none d-md-none text-center">
+            <button class="btn btn-green-3 mx-2" data-bs-slide="prev" data-bs-target="#treatmentPackagesCarousel"
+              type="button">
+              <i class="fa-angle-left fa-solid"></i></button><button class="btn btn-green-3 mx-2" data-bs-slide="next"
+              data-bs-target="#treatmentPackagesCarousel" type="button">
+              <i class="fa-angle-right fa-solid"></i>
+            </button>
           </div>
         </div>
       </div>
+
+      <script>
+        const tpData = [
+          { category: 'PREVENTIVE & DIAGNOSTICS', name: 'Initial consultation', price: '500', icon: 'fa-stethoscope' },
+          { category: 'PREVENTIVE & DIAGNOSTICS', name: 'OPG / panoramic X-ray', price: '600', icon: 'fa-stethoscope' },
+          { category: 'PREVENTIVE & DIAGNOSTICS', name: 'CBCT scan', price: '2,500', icon: 'fa-stethoscope' },
+          { category: 'PREVENTIVE & DIAGNOSTICS', name: 'Scaling & polishing', price: '1,200', icon: 'fa-stethoscope' },
+          { category: 'PREVENTIVE & DIAGNOSTICS', name: 'Digital X-rays(IOPA)', price: '200', icon: 'fa-stethoscope' },
+          { category: 'PREVENTIVE & DIAGNOSTICS', name: 'Fluoride application', price: '500', icon: 'fa-stethoscope' },
+          { category: 'PREVENTIVE & DIAGNOSTICS', name: 'Pit & fissure sealants', price: '600', icon: 'fa-stethoscope' },
+
+          { category: 'ROOT CANAL TREATMENT (RCT)', name: 'Anterior RCT', price: '5,000', icon: 'fa-house-medical' },
+          { category: 'ROOT CANAL TREATMENT (RCT)', name: 'Premolar RCT', price: '6000', icon: 'fa-house-medical' },
+          { category: 'ROOT CANAL TREATMENT (RCT)', name: 'Posterior / molar RCT', price: '6,500', icon: 'fa-house-medical' },
+          { category: 'ROOT CANAL TREATMENT (RCT)', name: 'Single-sitting RCT', price: '7,500', icon: 'fa-house-medical' },
+          { category: 'ROOT CANAL TREATMENT (RCT)', name: 'Microscope-assisted RCT', price: '7,500', icon: 'fa-house-medical' },
+          { category: 'ROOT CANAL TREATMENT (RCT)', name: 'Microscope-assisted RC', price: '7,500', icon: 'fa-house-medical' },
+
+
+          { category: 'CROWNS, CAPS & BRIDGES', name: 'PFM crown', price: '5,000', icon: 'fa-crown' },
+          { category: 'CROWNS, CAPS & BRIDGES', name: 'All-ceramic / E-max crown', price: '8,500', icon: 'fa-crown' },
+          { category: 'CROWNS, CAPS & BRIDGES', name: 'Zirconia crown / bridge', price: '12,000', icon: 'fa-crown' },
+          { category: 'DENTAL IMPLANTS', name: 'Single implant (Indian)', price: '20,000', icon: 'fa-tooth' },
+          { category: 'DENTAL IMPLANTS', name: 'Single implant (Imported)', price: '35,000', icon: 'fa-tooth' },
+          { category: 'DENTAL IMPLANTS', name: 'All-on-4 (per arch)', price: '2,75,000', icon: 'fa-tooth' },
+          { category: 'DENTAL IMPLANTS', name: 'All-on-6 (per arch)', price: '3,75,000', icon: 'fa-tooth' },
+          { category: 'COSMETIC DENTISTRY', name: 'Composite veneer', price: '5,000', icon: 'fa-wand-magic-sparkles' },
+          { category: 'COSMETIC DENTISTRY', name: 'Porcelain / ceramic veneer', price: '10,000', icon: 'fa-wand-magic-sparkles' },
+          { category: 'COSMETIC DENTISTRY', name: 'In-office laser whitening', price: '5,500', icon: 'fa-wand-magic-sparkles' },
+          { category: 'COSMETIC DENTISTRY', name: 'Smile makeover package', price: '35,000', icon: 'fa-wand-magic-sparkles' },
+          { category: 'ORTHODONTICS', name: 'Metal braces', price: '35,000', icon: 'fa-grip-lines-vertical' },
+          { category: 'ORTHODONTICS', name: 'Ceramic braces', price: '50,000', icon: 'fa-grip-lines-vertical' },
+          { category: 'ORTHODONTICS', name: 'Invisalign / clear aligners', price: '1,20,000', icon: 'fa-grip-lines-vertical' },
+          { category: 'FULL MOUTH REHABILITATION', name: 'Crown-based FMR', price: '1,25,000', icon: 'fa-circle-nodes' },
+          { category: 'FULL MOUTH REHABILITATION', name: 'Implant-based FMR', price: '2,75,000', icon: 'fa-circle-nodes' },
+        ];
+
+        function renderTpCarousel(filter) {
+          let filtered = tpData.filter(i => i.category === filter);
+
+          let html = '';
+          for (let i = 0; i < filtered.length; i += 4) {
+            let chunk = filtered.slice(i, i + 4);
+            let active = i === 0 ? 'active' : '';
+            html += '<div class="carousel-item ' + active + '"><div class="px-3 row d-flex align-items-stretch">';
+            for (let item of chunk) {
+              html += `<div class="col-lg-3 my-2">
+                         <div class="bg-white h-100 p-3 rounded-4 shadow-sm text-center d-flex flex-column">
+                           <div class="bg-icon d-inline-block p-2 rounded-4 shadow-sm text-center mx-auto mb-3">
+                             <i class="fa-solid ${item.icon} text-green-3 fs-3"></i>
+                           </div>
+                           <h5 class="card-title text-black fw-bold fs-6 mb-auto">${item.name}</h5>
+                           <p class="mb-0 mt-3 text-green-3 fw-bold small">
+                             Starting <span class="currency-code small">INR</span><span class="currency-amount"> ${item.price}</span>
+                           </p>
+                         </div>
+                       </div>`;
+            }
+            html += '</div></div>';
+          }
+          document.getElementById('tp-carousel-inner').innerHTML = html;
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+          renderTpCarousel('PREVENTIVE & DIAGNOSTICS'); // default
+          document.querySelectorAll('#package-pills-tab .nav-link').forEach(link => {
+            link.addEventListener('click', function (e) {
+              e.preventDefault();
+              document.querySelectorAll('#package-pills-tab .nav-link').forEach(l => l.classList.remove('active'));
+              this.classList.add('active');
+              renderTpCarousel(this.getAttribute('data-filter'));
+            });
+          });
+        });
+      </script>
     </section>
   </section>
   <!-- <section class="container mb-5 mb-lg-3 mb-md-3 mt-2">

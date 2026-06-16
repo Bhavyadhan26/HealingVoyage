@@ -1,14 +1,18 @@
 const currentUrl = encodeURIComponent(window.location.href);
 
-        document.getElementById("whatsappLinkEng").href =
-            "https://wa.me/19294192722?text=Hi! I’m contacting you regarding " + currentUrl + " Kindly get back to me.";
+        var waEng = document.getElementById("whatsappLinkEng");
+        if (waEng) {
+            waEng.href = "https://wa.me/19294192722?text=Hi! I’m contacting you regarding " + currentUrl + " Kindly get back to me.";
+        }
         
-        document.getElementById("whatsappLinkTruk").href = 
-                "https://wa.me/905444032369?text=Merhaba! Sizinle ilgili olarak iletişime geçiyorum " + currentUrl+ " Lütfen bana geri dönüş yapın.";     
+        var waTruk = document.getElementById("whatsappLinkTruk");
+        if (waTruk) {
+            waTruk.href = "https://wa.me/905444032369?text=Merhaba! Sizinle ilgili olarak iletişime geçiyorum " + currentUrl+ " Lütfen bana geri dönüş yapın.";     
+        }
 
-        if(document.getElementById("phoneWhatsappLink"))
-        {
-            document.getElementById("phoneWhatsappLink").href = "https://wa.me/19294192722?text=Hi! I’m contacting you regarding " + currentUrl + " Kindly get back to me.";
+        var phoneWa = document.getElementById("phoneWhatsappLink");
+        if (phoneWa) {
+            phoneWa.href = "https://wa.me/19294192722?text=Hi! I’m contacting you regarding " + currentUrl + " Kindly get back to me.";
         }
 
 siteUrl = '/';

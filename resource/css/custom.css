@@ -78,3 +78,7 @@
 				/*border-radius: 50%;*/
 				background-color:white;
 			}
+/* Treatment Packages Custom Styling */
+#package-pills-tab li a { background: #fff; border-radius: 28px !important; color: #000; }
+#package-pills-tab li a.active { background: var(--green-3) !important; color: #fff !important; }
+@media (min-width: 992px) { #package-pills-tab .nav-item { flex: 0 0 calc(16.666% - 0.85rem); max-width: calc(16.666% - 0.85rem); } }
